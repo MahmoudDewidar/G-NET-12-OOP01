@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="G-NET-12-OOP01/G-NET-12-OOP01.csproj" />
+  <Project Path="MyLibrary/MyLibrary.csproj" />
+  <Project Path="Part 02/Part 02.csproj" />
+</Solution>

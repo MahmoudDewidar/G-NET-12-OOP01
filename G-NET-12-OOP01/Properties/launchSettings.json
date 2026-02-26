@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "G-NET-12-OOP01": {
+      "commandName": "Project"
+    },
+    "WSL": {
+      "commandName": "WSL2",
+      "distributionName": ""
+    }
+  }
+}
